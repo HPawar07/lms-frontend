@@ -1,0 +1,215 @@
+@use "../../../assets/styles/abstracts/colors" as *;
+
+.navbar {
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: white;
+  color: $text-primary;
+
+  height: 72px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 40px;
+
+box-shadow:0 2px 12px rgba(0,0,0,.06);
+}
+
+.mat-mdc-outlined-button{
+
+    border-radius:50px;
+
+}
+
+.mat-mdc-unelevated-button{
+
+    border-radius:50px;
+
+}
+
+.navbar-left,
+.navbar-center,
+.navbar-right{
+
+  display:flex;
+  align-items:center;
+
+}
+
+.navbar-left{
+
+  gap:24px;
+
+}
+
+.navbar-right{
+
+  gap:16px;
+
+}
+
+.logo{
+
+  text-decoration:none;
+
+  font-size:28px;
+
+  font-weight:700;
+
+  color:$primary-color;
+
+}
+
+.search-field{
+
+    width:500px;
+
+}
+.search-field ::ng-deep .mat-mdc-text-field-wrapper{
+
+    border-radius:50px;
+
+    background:white;
+
+}
+
+
+.nav-link{
+
+  font-weight:500;
+
+}
+
+@media(max-width:1024px){
+
+  .search-field{
+
+      width:300px;
+
+  }
+
+}
+
+@media(max-width:768px){
+
+  .navbar{
+
+      padding:0 16px;
+
+  }
+
+  .navbar-center{
+
+      display:none;
+
+  }
+
+  .navbar-right button:first-child{
+
+      display:none;
+
+  }
+
+}
+
+button{
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  transition: transform .3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.03);
+}
+
+.logo-icon {
+
+  width: 48px;
+  height: 48px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+      135deg,
+      #4F46E5,
+      #7C3AED
+  );
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+}
+
+.logo-icon mat-icon{
+
+    color:white;
+
+    font-size:28px;
+
+    width:28px;
+
+    height:28px;
+
+}
+
+.logo-text{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.logo-title{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#1E293B;
+
+}
+
+.logo-subtitle{
+
+    font-size:11px;
+
+    color:#64748B;
+
+}
+
+.nav-link{
+
+    display:flex;
+    align-items:center;
+
+    gap:4px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:$primary-color;
+
+}

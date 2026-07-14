@@ -1,0 +1,47 @@
+<div class="course-card">
+
+    @if(course.bestseller){
+        <div class="badge">
+            Bestseller
+        </div>
+    }
+
+    <div class="course-image">
+
+        <img
+            [src]="course.image"
+            [alt]="course.title">
+
+    </div>
+
+    <div class="course-content">
+
+        <h3>{{ course.title }}</h3>
+
+        <p class="instructor">
+            {{ course.instructor }}
+        </p>
+
+        <div class="rating">
+
+            <span class="rating-value">
+                {{ course.rating }}
+            </span>
+
+            <span class="stars">
+                ★★★★★
+            </span>
+
+            <span class="students">
+                ({{ course.students }})
+            </span>
+
+        </div>
+
+        <h4>
+            ₹{{ course.price }}
+        </h4>
+
+    </div>
+
+</div>

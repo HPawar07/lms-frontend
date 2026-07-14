@@ -1,0 +1,31 @@
+<section class="featured-categories">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <h2>Browse Top Categories</h2>
+
+            <p>
+                Explore our most popular learning categories.
+            </p>
+
+        </div>
+
+        <div class="category-grid">
+
+            @for(category of categories; track category){
+
+                <div class="category-card">
+
+                    {{category}}
+
+                </div>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>

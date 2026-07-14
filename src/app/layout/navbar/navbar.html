@@ -1,0 +1,65 @@
+<mat-toolbar class="navbar">
+
+  <!-- Left Section -->
+  <div class="navbar-left">
+
+    <a routerLink="/" class="logo">
+
+    <div class="logo-icon">
+        <mat-icon>school</mat-icon>
+    </div>
+
+    <div class="logo-text">
+        <span class="logo-title">LMS</span>
+        <span class="logo-subtitle">
+            Learning Management System
+        </span>
+    </div>
+
+</a>
+
+   <button mat-button class="nav-link">
+
+    Categories
+
+    <mat-icon>
+        keyboard_arrow_down
+    </mat-icon>
+
+</button>
+
+  </div>
+
+  <!-- Center Section -->
+  <div class="navbar-center">
+
+    <mat-form-field appearance="outline" class="search-field">
+
+      <mat-icon matPrefix>search</mat-icon>
+
+      <input
+        matInput
+        placeholder="Search for courses">
+
+    </mat-form-field>
+
+  </div>
+
+  <!-- Right Section -->
+  <div class="navbar-right">
+
+    <button mat-button>
+      Become Instructor
+    </button>
+
+    <button mat-stroked-button color="primary">
+      Login
+    </button>
+
+    <button mat-flat-button color="primary">
+      Register
+    </button>
+
+  </div>
+
+</mat-toolbar>

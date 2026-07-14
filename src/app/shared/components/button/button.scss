@@ -1,0 +1,19 @@
+.btn-primary{
+    height:48px;
+    padding:0 24px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+
+    background:#6d28d9;
+    color:white;
+
+    font-size:15px;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    background:#5b21b6;
+}
