@@ -1,1 +1,98 @@
-<p>login works!</p>
+<div class="login-page">
+
+  <!-- Left Side -->
+
+  <div class="login-left">
+
+    <div class="overlay">
+
+      <h1>Learning Management System</h1>
+
+      <p>
+        Learn anywhere. Teach anyone.
+        Build your future with professional online courses.
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- Right Side -->
+
+  <div class="login-right">
+
+    <mat-card>
+
+      <h2>Welcome Back</h2>
+
+      <p class="subtitle">
+        Login to continue learning
+      </p>
+
+      <form>
+
+        <mat-form-field appearance="outline">
+
+          <mat-label>Email</mat-label>
+
+          <input
+            matInput
+            type="email">
+
+        </mat-form-field>
+
+
+        <mat-form-field appearance="outline">
+
+          <mat-label>Password</mat-label>
+
+          <input
+            matInput
+            type="password">
+
+        </mat-form-field>
+
+
+        <div class="options">
+
+          <mat-checkbox>
+            Remember Me
+          </mat-checkbox>
+
+          <a routerLink="/auth/forgot-password">
+            Forgot Password?
+          </a>
+
+        </div>
+
+
+        <button
+          mat-flat-button
+          color="primary"
+          class="login-btn">
+
+          Login
+
+        </button>
+
+      </form>
+
+
+      <div class="register">
+
+        Don't have an account?
+
+        <a routerLink="/auth/register">
+
+          Register
+
+        </a>
+
+      </div>
+
+    </mat-card>
+
+  </div>
+
+</div>

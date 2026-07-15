@@ -1,1 +1,66 @@
-<p>register works!</p>
+<div class="auth-page">
+
+  <div class="auth-left">
+    <h1>Create Account</h1>
+    <p>
+      Join our Learning Management System and start your learning journey.
+    </p>
+  </div>
+
+  <div class="auth-right">
+
+    <mat-card>
+
+      <h2>Register</h2>
+
+      <form>
+
+        <mat-form-field appearance="outline">
+          <mat-label>First Name</mat-label>
+          <input matInput />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Last Name</mat-label>
+          <input matInput />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Email</mat-label>
+          <input matInput type="email" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Password</mat-label>
+          <input matInput type="password" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Confirm Password</mat-label>
+          <input matInput type="password" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Role</mat-label>
+          <mat-select>
+            <mat-option value="student">Student</mat-option>
+            <mat-option value="instructor">Instructor</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <button mat-flat-button color="primary" class="auth-btn">
+          Register
+        </button>
+
+      </form>
+
+      <p class="bottom-link">
+        Already have an account?
+        <a routerLink="/auth/login">Login</a>
+      </p>
+
+    </mat-card>
+
+  </div>
+
+</div>
