@@ -5,28 +5,28 @@
 
     <a routerLink="/" class="logo">
 
-    <div class="logo-icon">
+      <div class="logo-icon">
         <mat-icon>school</mat-icon>
-    </div>
+      </div>
 
-    <div class="logo-text">
+      <div class="logo-text">
         <span class="logo-title">LMS</span>
         <span class="logo-subtitle">
-            Learning Management System
+          Learning Management System
         </span>
-    </div>
+      </div>
 
-</a>
+    </a>
 
-   <button mat-button class="nav-link">
+    <button mat-button class="nav-link">
 
-    Categories
+      Categories
 
-    <mat-icon>
+      <mat-icon>
         keyboard_arrow_down
-    </mat-icon>
+      </mat-icon>
 
-</button>
+    </button>
 
   </div>
 
@@ -37,9 +37,7 @@
 
       <mat-icon matPrefix>search</mat-icon>
 
-      <input
-        matInput
-        placeholder="Search for courses">
+      <input matInput placeholder="Search for courses">
 
     </mat-form-field>
 
@@ -52,11 +50,11 @@
       Become Instructor
     </button>
 
-    <button mat-stroked-button color="primary">
+    <button mat-stroked-button color="primary" routerLink="/auth/login">
       Login
     </button>
 
-    <button mat-flat-button color="primary">
+    <button mat-flat-button color="primary" routerLink="/auth/register">
       Register
     </button>
 

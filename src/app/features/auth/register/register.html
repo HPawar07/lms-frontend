@@ -1,66 +1,115 @@
-<div class="auth-page">
+<form [formGroup]="registerForm" (ngSubmit)="register()">
 
-  <div class="auth-left">
-    <h1>Create Account</h1>
-    <p>
-      Join our Learning Management System and start your learning journey.
-    </p>
-  </div>
+  <div class="auth-page">
 
-  <div class="auth-right">
+    <div class="auth-left">
+      <h1>Create Account</h1>
 
-    <mat-card>
+      <p>
+        Join our Learning Management System and start your learning journey.
+      </p>
+    </div>
 
-      <h2>Register</h2>
+    <div class="auth-right">
 
-      <form>
+      <mat-card>
+
+        <h2>Register</h2>
 
         <mat-form-field appearance="outline">
           <mat-label>First Name</mat-label>
-          <input matInput />
+
+          <input
+            matInput
+            formControlName="firstName">
+
         </mat-form-field>
 
         <mat-form-field appearance="outline">
           <mat-label>Last Name</mat-label>
-          <input matInput />
+
+          <input
+            matInput
+            formControlName="lastName">
+
         </mat-form-field>
 
         <mat-form-field appearance="outline">
           <mat-label>Email</mat-label>
-          <input matInput type="email" />
+
+          <input
+            matInput
+            type="email"
+            formControlName="email">
+
         </mat-form-field>
 
         <mat-form-field appearance="outline">
           <mat-label>Password</mat-label>
-          <input matInput type="password" />
+
+          <input
+            matInput
+            type="password"
+            formControlName="password">
+
         </mat-form-field>
 
         <mat-form-field appearance="outline">
           <mat-label>Confirm Password</mat-label>
-          <input matInput type="password" />
+
+          <input
+            matInput
+            type="password"
+            formControlName="confirmPassword">
+
         </mat-form-field>
 
         <mat-form-field appearance="outline">
+
           <mat-label>Role</mat-label>
-          <mat-select>
-            <mat-option value="student">Student</mat-option>
-            <mat-option value="instructor">Instructor</mat-option>
+
+          <mat-select formControlName="role">
+
+            <mat-option value="STUDENT">
+              Student
+            </mat-option>
+
+            <mat-option value="INSTRUCTOR">
+              Instructor
+            </mat-option>
+
+             <mat-option value="INSTRUCTOR">
+              Admin
+            </mat-option>
+
           </mat-select>
+
         </mat-form-field>
 
-        <button mat-flat-button color="primary" class="auth-btn">
+        <button
+          mat-flat-button
+          color="primary"
+          class="auth-btn"
+          type="submit">
+
           Register
+
         </button>
 
-      </form>
+        <p class="bottom-link">
 
-      <p class="bottom-link">
-        Already have an account?
-        <a routerLink="/auth/login">Login</a>
-      </p>
+          Already have an account?
 
-    </mat-card>
+          <a routerLink="/auth/login">
+            Login
+          </a>
+
+        </p>
+
+      </mat-card>
+
+    </div>
 
   </div>
 
-</div>
+</form>

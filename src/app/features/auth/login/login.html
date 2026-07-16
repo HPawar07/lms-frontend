@@ -17,7 +17,6 @@
 
   </div>
 
-
   <!-- Right Side -->
 
   <div class="login-right">
@@ -30,7 +29,9 @@
         Login to continue learning
       </p>
 
-      <form>
+      <form
+        [formGroup]="loginForm"
+        (ngSubmit)="login()">
 
         <mat-form-field appearance="outline">
 
@@ -38,10 +39,10 @@
 
           <input
             matInput
-            type="email">
+            type="email"
+            formControlName="email">
 
         </mat-form-field>
-
 
         <mat-form-field appearance="outline">
 
@@ -49,10 +50,10 @@
 
           <input
             matInput
-            type="password">
+            type="password"
+            formControlName="password">
 
         </mat-form-field>
-
 
         <div class="options">
 
@@ -66,18 +67,17 @@
 
         </div>
 
-
         <button
           mat-flat-button
           color="primary"
-          class="login-btn">
+          class="login-btn"
+          type="submit">
 
           Login
 
         </button>
 
       </form>
-
 
       <div class="register">
 
