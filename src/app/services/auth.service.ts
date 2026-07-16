@@ -48,7 +48,20 @@ export class AuthService {
                     return localStorage.getItem('token');
           }
 
+          isLoggedIn(): boolean {
+                    return !!this.getToken();
+          }
+
+          saveRole(role: string): void {
+                    localStorage.setItem('role', role);
+          }
+
+          getRole(): string | null {
+                    return localStorage.getItem('role');
+          }
+
           logout(): void {
                     localStorage.removeItem('token');
+                    localStorage.removeItem('role');
           }
 }

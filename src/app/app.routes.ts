@@ -10,6 +10,8 @@ import {DashboardLayout} from "./layout/dashboard-layout/dashboard-layout";
 import {StudentDashboard} from "./features/dashboard/student/student-dashboard/student-dashboard";
 import {InstructorDashboard} from "./features/dashboard/instructor/instructor-dashboard/instructor-dashboard";
 import {AdminDashboard} from "./features/dashboard/admin/admin-dashboard/admin-dashboard";
+import {authGuard} from "./core/guards/auth-guard";
+import {roleGuard} from "./core/guards/role-guard";
 
 export const routes: Routes = [
         {
@@ -54,21 +56,28 @@ export const routes: Routes = [
   {
     path: 'dashboard',
     component: DashboardLayout,
+    canActivate: [authGuard],
     children: [
 
       {
         path: 'student',
-        component:   StudentDashboard
+        component:   StudentDashboard,
+        canActivate: [roleGuard],
+        data: { role: 'STUDENT' }
       },
 
       {
         path: 'instructor',
-        component: InstructorDashboard
+        component: InstructorDashboard,
+        canActivate: [roleGuard],
+        data: { role: 'INSTRUCTOR' }
       },
 
       {
         path: 'admin',
-        component: AdminDashboard
+        component: AdminDashboard,
+        canActivate: [roleGuard],
+        data: { role: 'ADMIN' }
       }
 
     ]

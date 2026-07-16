@@ -54,7 +54,8 @@ export class Login {
       next: (response) => {
 
         this.authService.saveToken(response.token);
-
+        this.authService.saveRole(response.role);
+        
         switch (response.role) {
 
           case 'ADMIN':
