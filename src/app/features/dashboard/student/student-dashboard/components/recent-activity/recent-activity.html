@@ -1,0 +1,35 @@
+<mat-card>
+
+    <h2>Recent Activity</h2>
+
+    @for(activity of activities; track activity.title){
+
+        <div class="activity">
+
+            <mat-icon>
+
+                {{activity.icon}}
+
+            </mat-icon>
+
+            <div>
+
+                <h4>
+
+                    {{activity.title}}
+
+                </h4>
+
+                <p>
+
+                    {{activity.date}}
+
+                </p>
+
+            </div>
+
+        </div>
+
+    }
+
+</mat-card>

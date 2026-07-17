@@ -1,0 +1,40 @@
+.dashboard-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 30px;
+
+}
+
+.left h2 {
+
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+
+}
+
+.left p {
+
+    margin-top: 8px;
+    color: #64748b;
+
+}
+
+.right {
+
+    display: flex;
+    gap: 12px;
+
+}
+
+.right button{
+
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: white;
+
+}

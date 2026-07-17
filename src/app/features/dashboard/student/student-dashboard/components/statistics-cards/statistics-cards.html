@@ -1,0 +1,23 @@
+<div class="stats-grid">
+
+  @for (stat of stats; track stat.title) {
+
+    <mat-card class="stat-card">
+
+      <mat-icon class="icon">
+        {{ stat.icon }}
+      </mat-icon>
+
+      <div class="value">
+        {{ stat.value }}
+      </div>
+
+      <div class="title">
+        {{ stat.title }}
+      </div>
+
+    </mat-card>
+
+  }
+
+</div>

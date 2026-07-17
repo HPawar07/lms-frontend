@@ -1,0 +1,59 @@
+<h2 class="section-title">
+
+    Recommended Courses
+
+</h2>
+
+<div class="course-grid">
+
+    @for(course of courses; track course.id){
+
+        <mat-card class="course-card">
+
+            <div class="course-image">
+
+                <mat-icon>
+
+                    school
+
+                </mat-icon>
+
+            </div>
+
+            <h3>
+
+                {{course.title}}
+
+            </h3>
+
+            <p>
+
+                {{course.instructor}}
+
+            </p>
+
+            <div class="rating">
+
+                ⭐ {{course.rating}}
+
+            </div>
+
+            <div class="price">
+
+                ₹{{course.price}}
+
+            </div>
+
+            <button
+                    mat-flat-button
+                    color="primary">
+
+                View Course
+
+            </button>
+
+        </mat-card>
+
+    }
+
+</div>

@@ -1,0 +1,40 @@
+<mat-card>
+
+    <h2>
+        Continue Learning
+    </h2>
+
+    @for(course of courses; track course.title){
+
+        <div class="course">
+
+            <div class="course-header">
+
+                <span class="title">
+                    {{course.title}}
+                </span>
+
+                <span class="progress">
+                    {{course.progress}}%
+                </span>
+
+            </div>
+
+            <mat-progress-bar
+                    mode="determinate"
+                    [value]="course.progress">
+            </mat-progress-bar>
+
+            <button
+                    mat-flat-button
+                    color="primary">
+
+                Continue Learning
+
+            </button>
+
+        </div>
+
+    }
+
+</mat-card>
