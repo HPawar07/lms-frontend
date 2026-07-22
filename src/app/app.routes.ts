@@ -63,7 +63,7 @@ export const routes: Routes = [
         path: 'student',
         component:   StudentDashboard,
         canActivate: [roleGuard],
-        data: { role: 'STUDENT' }
+        data: { role: 'USER' }
       },
 
       {

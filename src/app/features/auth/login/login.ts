@@ -66,7 +66,7 @@ export class Login {
             this.router.navigate(['/dashboard/instructor']);
             break;
 
-          case 'STUDENT':
+          case 'USER':
             this.router.navigate(['/dashboard/student']);
             break;
 

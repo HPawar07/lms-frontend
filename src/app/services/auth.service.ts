@@ -1,14 +1,12 @@
 import { inject, Injectable } from '@angular/core';
 import { HttpClient } from "@angular/common/http";
 import { Observable } from "rxjs";
-import { Inject } from "@angular/core";
 
 export interface RegisterRequest {
           firstName: string;
           lastName: string;
           email: string;
           password: string;
-          role: 'ADMIN' | 'INSTRUCTOR' | 'STUDENT';
 }
 
 export interface LoginRequest {
@@ -24,6 +22,7 @@ export interface AuthenticationResponse {
           lastName: string;
           email: string;
           role: string;
+          isInstructor: boolean;
 }
 
 @Injectable({ providedIn: 'root' })
@@ -43,7 +42,19 @@ export class AuthService {
           saveToken(token: string): void {
                     localStorage.setItem('token', token);
           }
+          saveUser(response: AuthenticationResponse): void {
 
+                    localStorage.setItem('user', JSON.stringify(response));
+
+          }
+
+          getUser(): AuthenticationResponse | null {
+
+                    const user = localStorage.getItem('user');
+
+                    return user ? JSON.parse(user) : null;
+
+          }
           getToken(): string | null {
                     return localStorage.getItem('token');
           }

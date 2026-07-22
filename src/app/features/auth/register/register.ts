@@ -37,9 +37,8 @@ export class Register {
     firstName: '',
     lastName: '',
     email: '',
-    password: '',
-    role: 'STUDENT'
-  };
+    password: ''
+    };
 
   registerForm = this.fb.group({
 
@@ -51,10 +50,7 @@ export class Register {
 
     password: ['', [Validators.required, Validators.minLength(6)]],
 
-    confirmPassword: ['', Validators.required],
-
-    role: ['STUDENT', Validators.required]
-
+    confirmPassword: ['', Validators.required]
   });
 
   register(): void {
@@ -80,10 +76,7 @@ export class Register {
 
       email: this.registerForm.value.email!,
 
-      password: this.registerForm.value.password!,
-
-      role: this.registerForm.value.role as
-        'ADMIN' | 'INSTRUCTOR' | 'STUDENT'
+      password: this.registerForm.value.password!
 
     };
 
