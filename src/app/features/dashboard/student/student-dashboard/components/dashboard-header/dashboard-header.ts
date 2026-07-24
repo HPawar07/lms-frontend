@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { CommonModule } from '@angular/common';
-
+import { Router } from '@angular/router';
 @Component({
   selector: 'app-dashboard-header',
   imports: [MatIconModule, CommonModule],
@@ -10,6 +10,11 @@ import { CommonModule } from '@angular/common';
 })
 export class DashboardHeader {
   userName: string = 'Harshad';
+  private router = inject(Router);
+
+  becomeInstructor() {
+    this.router.navigate(['/dashboard/student/become-instructor']);
+  }
 
   stats = [
     {

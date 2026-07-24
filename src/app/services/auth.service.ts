@@ -75,4 +75,11 @@ export class AuthService {
                     localStorage.removeItem('token');
                     localStorage.removeItem('role');
           }
+          saveAuthentication(response: AuthenticationResponse): void {
+
+                    localStorage.setItem('token', response.token);
+                    localStorage.setItem('role', response.role);
+                    localStorage.setItem('user', JSON.stringify(response));
+
+          }
 }

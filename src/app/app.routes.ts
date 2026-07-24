@@ -1,20 +1,21 @@
 import { Routes } from '@angular/router';
-import {Home} from "./features/home/pages/home/home";
-import {PublicLayout} from "./layout/public-layout/public-layout";
-import {AuthLayout} from "./layout/auth-layout/auth-layout";
-import {Login} from "./features/auth/login/login";
-import {Register} from "./features/auth/register/register";
-import {ForgotPassword} from "./features/auth/forgot-password/forgot-password";
-import {ResetPassword} from "./features/auth/reset-password/reset-password";
-import {DashboardLayout} from "./layout/dashboard-layout/dashboard-layout";
-import {StudentDashboard} from "./features/dashboard/student/student-dashboard/student-dashboard";
-import {InstructorDashboard} from "./features/dashboard/instructor/instructor-dashboard/instructor-dashboard";
-import {AdminDashboard} from "./features/dashboard/admin/admin-dashboard/admin-dashboard";
-import {authGuard} from "./core/guards/auth-guard";
-import {roleGuard} from "./core/guards/role-guard";
-
+import { Home } from "./features/home/pages/home/home";
+import { PublicLayout } from "./layout/public-layout/public-layout";
+import { AuthLayout } from "./layout/auth-layout/auth-layout";
+import { Login } from "./features/auth/login/login";
+import { Register } from "./features/auth/register/register";
+import { ForgotPassword } from "./features/auth/forgot-password/forgot-password";
+import { ResetPassword } from "./features/auth/reset-password/reset-password";
+import { DashboardLayout } from "./layout/dashboard-layout/dashboard-layout";
+import { StudentDashboard } from "./features/dashboard/student/student-dashboard/student-dashboard";
+import { InstructorDashboard } from "./features/dashboard/instructor/instructor-dashboard/instructor-dashboard";
+import { AdminDashboard } from "./features/dashboard/admin/admin-dashboard/admin-dashboard";
+import { authGuard } from "./core/guards/auth-guard";
+import { roleGuard } from "./core/guards/role-guard";
+import { BecomeInstructor } from './features/dashboard/student/become-instructor/become-instructor';
+import { instructorGuard } from './core/guards/instructor-gaurd';
 export const routes: Routes = [
-        {
+  {
     path: '',
     component: PublicLayout,
     children: [
@@ -61,16 +62,25 @@ export const routes: Routes = [
 
       {
         path: 'student',
-        component:   StudentDashboard,
         canActivate: [roleGuard],
-        data: { role: 'USER' }
+        data: { role: 'USER' },
+        children: [
+          {
+            path: '',
+            component: StudentDashboard
+          },
+          {
+            path: 'become-instructor',
+            component: BecomeInstructor
+          }
+        ]
       },
+
 
       {
         path: 'instructor',
         component: InstructorDashboard,
-        canActivate: [roleGuard],
-        data: { role: 'INSTRUCTOR' }
+        canActivate: [instructorGuard]
       },
 
       {
@@ -82,7 +92,6 @@ export const routes: Routes = [
 
     ]
   },
-
   {
     path: '**',
     redirectTo: ''

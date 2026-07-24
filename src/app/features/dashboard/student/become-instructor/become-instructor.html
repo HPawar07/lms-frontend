@@ -1,0 +1,92 @@
+<div class="page-container">
+
+    <mat-card>
+
+        <mat-card-header>
+
+            <mat-card-title>
+                Become an Instructor
+            </mat-card-title>
+
+            <mat-card-subtitle>
+                Share your knowledge with learners around the world.
+            </mat-card-subtitle>
+
+        </mat-card-header>
+
+        <mat-card-content>
+
+            <form
+                [formGroup]="instructorForm"
+                (ngSubmit)="onSubmit()">
+
+                <mat-form-field appearance="outline">
+
+                    <mat-label>Professional Headline</mat-label>
+
+                    <input
+                        matInput
+                        formControlName="headline">
+
+                    <mat-error
+                        *ngIf="instructorForm.get('headline')?.hasError('required')">
+
+                        Headline is required
+
+                    </mat-error>
+
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+
+                    <mat-label>Biography</mat-label>
+
+                    <textarea
+                        matInput
+                        rows="6"
+                        formControlName="biography">
+                    </textarea>
+
+                    <mat-error
+                        *ngIf="instructorForm.get('biography')?.hasError('required')">
+
+                        Biography is required
+
+                    </mat-error>
+
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+
+                    <mat-label>Years of Experience</mat-label>
+
+                    <input
+                        matInput
+                        type="number"
+                        formControlName="yearsOfExperience">
+
+                    <mat-error
+                        *ngIf="instructorForm.get('yearsOfExperience')?.hasError('required')">
+
+                        Experience is required
+
+                    </mat-error>
+
+                </mat-form-field>
+
+                <button
+                    mat-raised-button
+                    color="primary"
+                    type="submit">
+
+                    Continue
+
+                </button>
+
+            </form>
+
+        </mat-card-content>
+
+    </mat-card>
+
+</div>
