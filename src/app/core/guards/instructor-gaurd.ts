@@ -9,7 +9,7 @@ export const instructorGuard: CanActivateFn = () => {
 
   const user = authService.getUser();
 
-  if (user?.isInstructor) {
+  if (user?.instructor) {
     return true;
   }
 

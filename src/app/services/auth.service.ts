@@ -22,7 +22,7 @@ export interface AuthenticationResponse {
           lastName: string;
           email: string;
           role: string;
-          isInstructor: boolean;
+          instructor: boolean;
 }
 
 @Injectable({ providedIn: 'root' })
